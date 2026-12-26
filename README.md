@@ -1,6 +1,6 @@
 # Hi, I'm Mick
 
-I'm a software developer in Germany. I use **Python** and **TypeScript** to build products for competitive gamers and small marketing teams. I also write tools that help developers check the work of AI coding agents.
+I'm a software developer in Germany. I use **Python** and **TypeScript** to build products for competitive gamers and software teams. I also write tools that help developers check the work of AI coding agents.
 
 ## Products
 
@@ -10,11 +10,11 @@ I built a drop planner that works backwards from your landing spot to tell you w
 
 [Review a match](https://fortiq.app/r/demo?lang=en) &nbsp;&middot;&nbsp; [Plan a drop](https://fortiq.app)
 
-<img src="assets/video.svg" alt="" width="26" height="22" align="absmiddle"> &nbsp;**[Riffwing](https://riffwing.vercel.app/en)** &nbsp; / &nbsp; Video experiments
+<img src="assets/video.svg" alt="" width="26" height="22" align="absmiddle"> &nbsp;**[Riffwing](https://riffwing.vercel.app/en)** &nbsp; / &nbsp; Customer acquisition with AI agents
 
-I built a video tool that lets an AI agent turn one product demo into two short videos. Each starts with a different hook so you can test which one attracts more customers. Currently in closed beta.
+I built Riffwing so teams can use their existing AI agent to test whether short videos bring in new users. In the closed beta, the agent turns approved footage into two cuts with different openings for you to review. You decide what to publish and use your own product data to track signups or first use.
 
-[Watch sample videos](https://riffwing.vercel.app/en#showcase)
+[Explore Riffwing](https://riffwing.vercel.app/en) &nbsp;&middot;&nbsp; [See how to connect your agent](https://riffwing.vercel.app/en/docs)
 
 ## Open source
 
