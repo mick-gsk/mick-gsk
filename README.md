@@ -10,11 +10,11 @@ I built a drop planner that works backwards from your landing spot to tell you w
 
 [Review a match](https://fortiq.app/r/demo?lang=en) &nbsp;&middot;&nbsp; [Plan a drop](https://fortiq.app)
 
-<img src="assets/video.svg" alt="" width="26" height="22" align="absmiddle"> &nbsp;**[Riffwing](https://riffwing.vercel.app/en)** &nbsp; / &nbsp; Customer acquisition with AI agents
+<img src="assets/fennor.png" alt="" width="24" height="24" align="absmiddle"> &nbsp;**[Fennor](https://riffwing.vercel.app/en)** &nbsp; / &nbsp; Customer acquisition with AI agents
 
-I built Riffwing so teams can use their existing AI agent to test whether short videos bring in new users. In the closed beta, the agent turns approved footage into two cuts with different openings for you to review. You decide what to publish and use your own product data to track signups or first use.
+I built Fennor so teams can use their existing AI agent to test whether short videos bring in new users. In the closed beta, the agent turns approved footage into two cuts with different openings for you to review. You decide what to publish and use your own product data to track signups or first use.
 
-[Explore Riffwing](https://riffwing.vercel.app/en) &nbsp;&middot;&nbsp; [See how to connect your agent](https://riffwing.vercel.app/en/docs)
+[Explore Fennor](https://riffwing.vercel.app/en) &nbsp;&middot;&nbsp; [See how to connect your agent](https://riffwing.vercel.app/en/docs)
 
 ## Open source
 
