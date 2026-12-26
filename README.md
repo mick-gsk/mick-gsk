@@ -10,11 +10,11 @@ I built a drop planner that works backwards from your landing spot to tell you w
 
 [Review a match](https://fortiq.app/r/demo?lang=en) &nbsp;&middot;&nbsp; [Plan a drop](https://fortiq.app)
 
-<img src="assets/video.svg" alt="" width="26" height="22" align="absmiddle"> &nbsp;**[Riffwing](https://riffwing.vercel.app/en)** &nbsp; / &nbsp; Video experiments
+<img src="assets/fennor.png" alt="" width="24" height="24" align="absmiddle"> &nbsp;**[Fennor](https://riffwing.vercel.app/en)** &nbsp; / &nbsp; Short videos for software teams
 
-I built a video tool that lets an AI agent turn one product demo into two short videos. Each starts with a different hook so you can test which one attracts more customers. Currently in closed beta.
+I built Fennor so teams can use their own AI agent to test what gets people to try a product. In the closed beta, the agent turns one approved demo into two short videos with different openings. You review both and choose what to test.
 
-[Watch sample videos](https://riffwing.vercel.app/en#showcase)
+[Watch the examples](https://riffwing.vercel.app/en#showcase) &nbsp;&middot;&nbsp; [Connect your agent](https://riffwing.vercel.app/en/docs)
 
 ## Open source
 
